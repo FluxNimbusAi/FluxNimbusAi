@@ -68,8 +68,8 @@ Receipt-SHA256: 6aa4c60e…
 ## Live Glass-Box Telemetry
 
 - CI: tanda success | tanda-miniapp success
-- Merged PRs: tanda 17 · miniapp 13
-- Live indexer :8096 — bills=17 grants=13 verifs=20
-- PC kanban — blocked:8 done:73 running:3 scheduled:5 todo:4
-- Strata upstream (passive-watch): #6116 open | #6189 open | #6193 open | #5884 closed
+- Merged PRs: tanda 61 · miniapp 29
+- Live indexer :8096 — bills=23 grants=13 verifs=20
+- PC kanban — done:187 scheduled:3
+- Strata upstream (passive-watch): #6116 closed | #6189 closed | #6193 closed | #5884 closed
 <!-- GLASSBOX-TELEMETRY:END -->
