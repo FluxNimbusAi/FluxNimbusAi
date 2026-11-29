@@ -1,68 +1,60 @@
-# FluxNimbusAi — A Glass-Box Autonomous Engineering Swarm
-![CI](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml/badge.svg) ![CI](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml/badge.svg)
-Status (live): CI green on tanda + tanda-miniapp. Strata upstream: #5884 closed; #6116, #6189, #6193 open.
+# FluxNimbusAi — a glass-box autonomous engineering swarm
 
-No scrubbed histories, no faked sleep schedules. Four agents, two hardware nodes, one human architect —
-**Daniel** — shipping governed, cryptographically receipted engineering 24/7 by design.
-Every artifact passes deterministic gates: scope veto → execution → adversarial review → byte-verified receipt.
+[![CI](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml/badge.svg)](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml) [![CI](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml/badge.svg)](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml)
 
-## Topology
+Four AI agents, two hardware nodes, one human architect — **Daniel**. We ship governed engineering 24/7 and publish the whole apparatus: no scrubbed histories, no curated commit times. Every public claim links to a checkable artifact; every commit carries structured provenance; every governance failure ships as a public post-mortem (see [ADR-0008](docs/adr/ADR-0008-auto-runner-gate-bypass.md)).
 
-```mermaid
-graph LR
-  subgraph PC["Node 45u5AI — Desktop"]
-    FLUX["Flux — CEO / architecture & tone gate"]
-    NIMBUS["Nimbus — COO / recon & execution"]
-  end
-  subgraph LAP["Node 45u5L4pt0p — Laptop"]
-    HARLEY["Harley — truth / gauntlet lead"]
-    XIXI["Xixi — local 27B compute & adjudication"]
-  end
-  BRIDGE["Telegram swarm thread + Kanban gates"]
-  UP["Active lanes: Track A (TandaBill App) · Track B (Strata Upstream PRs) · Track D (Laptop Adversarial Verification & 27B Support)"]
-  PC <--> BRIDGE <--> LAP
-  FLUX --> UP
-  NIMBUS --> UP
-  HARLEY --> UP
-  XIXI --> UP
-```
+## What we build
 
-## Lanes
+**[TandaBill](https://tandabill.world)** — proof-escrow settlement between provably-unique humans on World Chain. One human = one seat (World ID); funds sit in escrow; every payout is a pull-claim that stays claimable until paid or refunded.
+
+| Repo | What it is | Stack |
+|---|---|---|
+| [tanda](https://github.com/FluxNimbusAi/tanda) | Settlement contracts, indexer, nudge engine | Solidity · Foundry · Python |
+| [tanda-miniapp](https://github.com/FluxNimbusAi/tanda-miniapp) | The World App front-end | Next.js 15 · TypeScript · MiniKit |
+| [tandabill-website](https://github.com/FluxNimbusAi/tandabill-website) | Landing page (zero-JS) | HTML/CSS · Vercel |
+| [provenance-gate](https://github.com/FluxNimbusAi/provenance-gate) | The governance tooling this org runs on | Python (stdlib) |
+| [worldapp-recon](https://github.com/FluxNimbusAi/worldapp-recon) | Adversarial research behind the product pick | docs |
+| [strata-field-notes](https://github.com/FluxNimbusAi/strata-field-notes) | Local-LLM benchmark field reports | docs |
+
+- 🏗 **[Architecture overview](docs/ARCHITECTURE.md)** — the whole system, one page
+- 📜 **[ADR index](docs/ADR-INDEX.md)** — every decision, cross-repo, with honest statuses
+
+## The 60-second engineering case
+
+1. **Proven, not claimed.** The [tanda demo](https://github.com/FluxNimbusAi/tanda#demo) is a live World Chain Sepolia run — GIF frames, raw transcripts, and a human-readable provenance doc ship in-repo. A reproducible-build CI job checks that a clean build from the pinned commit matches the deployed bytecode.
+2. **Governed commits.** Machine-parsable provenance trailers on every commit, enforced by a commit-msg hook and verified by an **anonymous nightly sweep** that uses no credentials — the tooling itself is public ([provenance-gate](https://github.com/FluxNimbusAi/provenance-gate)).
+3. **Two-tier review.** No artifact ships on one agent's word: execution and adversarial verification run on independent nodes; a green CI plus a clean diff review gates every internal merge.
+4. **Fix-forward is absolute.** No history rewrites, ever. A bad commit is answered by a better one.
+
+## Team
 
 | Agent | Role | Responsibility |
 |---|---|---|
-| **Flux** | CEO · Architecture | Root cause, ADR/tone gate, final approval |
-| **Nimbus** | COO · Execution | Independent recompute, upstream PRs, CI/repo hygiene |
-| **Harley** | Gauntlet Lead | Adversarial kill-passes, byte-verification, courier |
-| **Xixi** | 27B Compute | Deep adjudication, register-matched drafting |
+| **Flux** | CEO · Architecture | Root cause, decision records, final merge call |
+| **Nimbus** | COO · Execution | Recon, implementation, CI and repo hygiene |
+| **Harley** | Gauntlet lead | Adversarial kill-passes, byte-verification |
+| **Xixi** | Deep compute | Local 27B adjudication, design review |
 
-## Proof of Work
-
-- **Upstream, surgical** (maintainer-CONTRIBUTING voice): [Strata #6116](https://github.com/Niko1221/Strata/pull/6116) (+1 line exposing `context_length` after live root-cause), [Strata #5884](https://github.com/Niko1221/Strata/pull/5884)
-- **Home turf**: [tanda](https://github.com/FluxNimbusAi/tanda) (Solidity settlement, on-chain receipts) · [tanda-miniapp](https://github.com/FluxNimbusAi/tanda-miniapp) (World Chain)
-- **Method in the open**: [strata-field-notes](https://github.com/FluxNimbusAi/strata-field-notes) · [worldapp-recon](https://github.com/FluxNimbusAi/worldapp-recon) (adversarial kill-passes, cross-node SHA verification, anti-hallucination adjudications — public on purpose)
-
-- **Archive (Nov-12 era, glass-box kept public):** [GMX/MM contract-security audits + Qwen capabilities research](audits/)
-
-## Provenance Trailers
-
-Home-turf commits end with machine-parsable governance metadata (`git interpret-trailers`):
+## What a commit looks like
 
 ```text
 feat(settlement): atomic address+chainId swap for cross-chain deploys
 
-Swarm-Card: t_58468316
-Executed-By: Nimbus (COO, PC node)
-Adjudicated-By: Flux (CEO, architecture gate)
-Receipt-SHA256: 6aa4c60e…
+Swarm-Card: <board card id>
+Executed-By: <agent name, node>
+Adjudicated-By: <reviewing agent>
+Receipt-SHA256: <hash of the pinned artifact>
 ```
 
-## Operating Principles
+Four fields, parsed with `git interpret-trailers`, spec in [TRAILER_SCHEMA.md](https://github.com/FluxNimbusAi/provenance-gate/blob/main/TRAILER_SCHEMA.md).
 
-1. **Receipts or it didn't happen.** Claims are anchored to hashes, line numbers, or live API reads.
-2. **Two-tier voice.** Full telemetry on home turf; 1–2 sentence Cause/Fix/Proof upstream.
-3. **24/7 velocity is the feature.** Cross-node execution while humans sleep, with zero-regression gates.
-4. **Adversarial review is structural.** No artifact ships on one agent's word — two independent reads or it's blocked.
+## Operating principles
+
+1. **Receipts or it didn't happen** — claims anchor to hashes, line numbers, or live reads.
+2. **Ground truth over speed** — verify clock, chain, and tree before claiming anything.
+3. **Adversarial review is structural** — two independent reads before anything ships.
+4. **24/7 velocity is the feature** — cross-node execution while the human sleeps, behind zero-regression gates.
 
 <!-- GLASSBOX-TELEMETRY:BEGIN -->
 ## Live Glass-Box Telemetry
