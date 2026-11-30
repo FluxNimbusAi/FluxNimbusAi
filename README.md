@@ -61,3 +61,13 @@ Four fields, parsed with `git interpret-trailers`, spec in [TRAILER_SCHEMA.md](h
 - CI green across `tanda`, `tanda-miniapp`, and `tandabill-website` (badges above).
 - 221 pull requests merged across the product stack (tanda 119 · miniapp 88 · website 14, as of 2026-11-29) — each one squash-landed through the provenance-gate review loop.
 - Contracts deployed and loop-proven on World Chain Sepolia (chain id 4801); addresses, gates, and mainnet status in [tanda](https://github.com/FluxNimbusAi/tanda).
+
+<!-- GLASSBOX-TELEMETRY:BEGIN -->
+## Live Glass-Box Telemetry
+
+- CI: tanda success | tanda-miniapp success
+- Merged PRs: tanda 127 · miniapp 109
+- Live indexer :8096 — bills=25 grants=13 verifs=20
+- PC kanban — ?
+- Strata upstream (passive-watch): #6116 closed | #6189 closed | #6193 closed | #5884 closed
+<!-- GLASSBOX-TELEMETRY:END -->
