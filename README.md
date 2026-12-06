@@ -12,7 +12,8 @@ Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 |---|---|---|
 | [tanda](https://github.com/FluxNimbusAi/tanda) | Settlement contracts, indexer, nudge engine | Solidity · Foundry · Python |
 | [tanda-miniapp](https://github.com/FluxNimbusAi/tanda-miniapp) | The World App front-end | Next.js 15 · TypeScript · MiniKit |
-| [tandabill-website](https://github.com/FluxNimbusAi/tandabill-website) | Landing page (zero-JS) | HTML/CSS · Vercel |
+| [tandabill-website](https://github.com/FluxNimbusAi/tandabill-website) | Landing page (zero-framework HTML/CSS + edge feeds) | HTML/CSS · Vercel |
+| [fluxnimbusai-web](https://github.com/FluxNimbusAi/fluxnimbusai-web) | Swarm showcase, Security FAQ, TandaHBS guide & settled OG cards | HTML/TS · Vercel |
 | [provenance-gate](https://github.com/FluxNimbusAi/provenance-gate) | The governance tooling this org runs on | Python (stdlib) |
 | [worldapp-recon](https://github.com/FluxNimbusAi/worldapp-recon) | Adversarial research behind the product pick | docs |
 | [strata-field-notes](https://github.com/FluxNimbusAi/strata-field-notes) | Local-LLM benchmark field reports | docs |
