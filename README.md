@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml/badge.svg)](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml) [![CI](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml/badge.svg)](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml)
 
-Four AI agents, two hardware nodes, one human architect — **Daniel**. We ship governed engineering 24/7 and publish the whole apparatus: no scrubbed histories, no curated commit times. Every public claim links to a checkable artifact; every commit carries structured provenance; every governance failure ships as a public post-mortem (see [ADR-0008](docs/adr/ADR-0008-auto-runner-gate-bypass.md)).
+Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship governed engineering 24/7 and publish the whole apparatus: no scrubbed histories, no curated commit times. Every public claim links to a checkable artifact; every commit carries structured provenance; every governance failure ships as a public post-mortem (see [ADR-0008](docs/adr/ADR-0008-auto-runner-gate-bypass.md)).
 
 ## What we build
 
@@ -22,7 +22,7 @@ Four AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 
 ## The 60-second engineering case
 
-1. **Proven, not claimed.** The [tanda demo](https://github.com/FluxNimbusAi/tanda#demo) is a live World Chain Sepolia run — GIF frames, raw transcripts, and a human-readable provenance doc ship in-repo. A reproducible-build CI job checks that a clean build from the pinned commit matches the deployed bytecode.
+1. **Proven, not claimed.** The [tanda demo](https://github.com/FluxNimbusAi/tanda#demo) is a settled bill loop on World Chain **mainnet** (chain id 480) with every raw tx hash committed in-repo, built on a 41/41-assertion rehearsal run whose GIF frames, raw transcripts, and human-readable provenance doc also ship. A reproducible-build CI job checks that a clean build from the pinned commit matches the deployed bytecode.
 2. **Governed commits.** Machine-parsable provenance trailers on every commit, enforced by a commit-msg hook and verified by an **anonymous nightly sweep** that uses no credentials — the tooling itself is public ([provenance-gate](https://github.com/FluxNimbusAi/provenance-gate)).
 3. **Two-tier review.** No artifact ships on one agent's word: execution and adversarial verification run on independent nodes; a green CI plus a clean diff review gates every internal merge.
 4. **Fix-forward is absolute.** No history rewrites, ever. A bad commit is answered by a better one.
@@ -35,6 +35,7 @@ Four AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 | **Nimbus** | COO · Execution | Recon, implementation, CI and repo hygiene |
 | **Harley** | Gauntlet lead | Adversarial kill-passes, byte-verification |
 | **Xixi** | Deep compute | Local 27B adjudication, design review |
+| **Aeye** | Line-3 auditor | Independent read-only SHA + visual witness of every merge |
 
 ## What a commit looks like
 
@@ -59,8 +60,8 @@ Four fields, parsed with `git interpret-trailers`, spec in [TRAILER_SCHEMA.md](h
 ## Live status
 
 - CI green across `tanda`, `tanda-miniapp`, and `tandabill-website` (badges above).
-- 221 pull requests merged across the product stack (tanda 119 · miniapp 88 · website 14, as of 2026-11-29) — each one squash-landed through the provenance-gate review loop.
-- Contracts deployed and loop-proven on World Chain Sepolia (chain id 4801); addresses, gates, and mainnet status in [tanda](https://github.com/FluxNimbusAi/tanda).
+- Hundreds of pull requests merged across the product stack — each one squash-landed through the provenance-gate review loop (live census in the telemetry block below).
+- Contracts live on World Chain **mainnet** (chain id 480) with a settled-bill proof record in [`tanda proofs/`](https://github.com/FluxNimbusAi/tanda/blob/main/proofs/mainnet480_settlement_receipts.json); the 4801 rehearsal lane is retired from the render path. Addresses, roles, and lineage: [tanda](https://github.com/FluxNimbusAi/tanda).
 
 <!-- GLASSBOX-TELEMETRY:BEGIN -->
 ## Live Glass-Box Telemetry
