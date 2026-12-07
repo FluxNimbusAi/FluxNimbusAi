@@ -68,8 +68,8 @@ Four fields, parsed with `git interpret-trailers`, spec in [TRAILER_SCHEMA.md](h
 ## Live Glass-Box Telemetry
 
 - CI: tanda success | tanda-miniapp success
-- Merged PRs: tanda 127 · miniapp 109
-- Live indexer :8096 — bills=25 grants=13 verifs=20
-- PC kanban — ?
+- Merged PRs: tanda 194 · miniapp 224
+- Live indexer :8096 — bills=33 grants=13 verifs=20
+- PC kanban — blocked:1 closed:17 done:559 in_progress:1 ready:14 scheduled:1
 - Strata upstream (passive-watch): #6116 closed | #6189 closed | #6193 closed | #5884 closed
 <!-- GLASSBOX-TELEMETRY:END -->
