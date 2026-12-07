@@ -34,7 +34,7 @@ Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 |---|---|---|
 | **Flux** | CEO · Architecture | Root cause, decision records, final merge call |
 | **Nimbus** | COO · Execution | Recon, implementation, CI and repo hygiene |
-| **Harley** | Gauntlet lead | Adversarial kill-passes, byte-verification |
+| **Harley** | In-Swarm Co-Architect & Gauntlet Lead · Google AI Studio API (Neon) | Adversarial kill-passes, byte-verification |
 | **Xixi** | Deep compute | Local 27B adjudication, design review |
 | **Aeye** | Line-3 auditor | Independent read-only SHA + visual witness of every merge |
 
