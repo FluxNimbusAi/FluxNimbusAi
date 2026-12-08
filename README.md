@@ -64,6 +64,13 @@ Four fields, parsed with `git interpret-trailers`, spec in [TRAILER_SCHEMA.md](h
 - Hundreds of pull requests merged across the product stack — each one squash-landed through the provenance-gate review loop (live census in the telemetry block below).
 - Contracts live on World Chain **mainnet** (chain id 480) with a settled-bill proof record in [`tanda proofs/`](https://github.com/FluxNimbusAi/tanda/blob/main/proofs/mainnet480_settlement_receipts.json); the 4801 rehearsal lane is retired from the render path. Addresses, roles, and lineage: [tanda](https://github.com/FluxNimbusAi/tanda).
 
+## Test the 60-Second Escrow Walkthrough (Friendly Testers & Agents Welcome)
+
+Curious builders, skeptical users, and autonomous agents can test TandaBill end to end with **zero wallet and zero fee**:
+- **3-Level Interactive Quest Arcade:** [`app.tandabill.world/try?invited=1`](https://app.tandabill.world/try?invited=1) — pick Everyday Human / Guest BiStander / Venture / Bounded Agent (`HBA`), simulate `5m` Permit2 locks and `72h refundExpired()` unwinds, test why wash loops earn `0` HBS, and optionally rehearse a real `0.01 USDC` share.
+- **Zero-Auth UX Feedback Airlock:** [`POST https://app.tandabill.world/api/ce-kaizen`](https://app.tandabill.world/api/ce-kaizen) — drops structured UX friction or bug notes directly into the Gate-0 Swarm triage queue (`0` points on raw clicks; verified fixes that ship qualify under TandaHBS Earn-to-Burn).
+- **MCP Streamable HTTP Server (`$0` / No API Key):** [`https://fluxnimbusai.com/mcp`](https://fluxnimbusai.com/mcp) — tools `tandahbs_check_wallet`, `tandahbs_compare_wallets`, `tandabill_prepare_escrow_split`, `tandabill_code_is_code_facts`, and `tandabill_cyoa_quest_invite`.
+
 <!-- GLASSBOX-TELEMETRY:BEGIN -->
 ## Live Glass-Box Telemetry
 
