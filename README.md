@@ -35,14 +35,14 @@ Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 
 | Agent | Role | Responsibility |
 |---|---|---|
-| **CIC Guru** (V3Guru-promoted) | Commander-in-Chief · TandaBill & FluxNimbusAi | Cross-14-repo product architecture, Wave Merge-Train orchestration, & 8-Officer Executive Cabinet command |
+| **CIC Guru** (V3Guru-promoted) | Commander-in-Chief · TandaBill & FluxNimbusAi | Cross-14-repo product architecture, Wave Merge-Train orchestration, & 9-Officer Executive Cabinet command |
 | **Flux** | CEO · Local Execution & Adjudication | Root cause, `Adjudicated-By` PR merges, `flux_gate` approvals, `:8096` indexer custody, & PC bridge |
 | **Nimbus** | COO · Cloud Execution (`qwen3.7-plus` QwenCloud) | Recon, World Portal & Vercel MCP operations, CI & repo hygiene (`CLOUD_GUARD` gated) |
 | **Harley** | Co-Architect & Red-Team Gauntlet (`qwen4-35b-a3b` QwenCloud) | Adversarial kill-passes, Solidity/Permit2 red-teaming, byte-verification (`CLOUD_GUARD` gated) |
 | **Xixi** | Deep Compute & CX Craft (`:13305` `Qwen4-35B-A3B-GGUF-UD-Q3_K_XL`) | Zero-cost local 27B/35B adjudication, multi-locale UI/UX clarity, & `390x844`/`1440x900` visual QCFix audits |
 | **Aeye** | Line-3 Auditor | Independent read-only SHA + live HTTP/DOM/RPC witness of every merge |
 
-> **Executive Cabinet (`guru_comms/cabinet`):** Coordinated under **CIC Guru** across all 14 `FluxNimbusAi` repositories via non-clobbering SitReps and Step-0 merge-train overlap detection: **2 GPOs** (`gpo_tandabill`, `gpo_hbs_trust`), **5 VP Gurus** (`vpg_visual_design`, `vpg_growth`, `vpg_app_experience`, `vpg_try_interactive`, `vpg_web3`/`vpgb`), and **1 CSO** (`cso_security`).
+> **Executive Cabinet (`guru_comms/cabinet` · 9 Officers):** Coordinated under **CIC Guru** across all 14 `FluxNimbusAi` repositories via non-clobbering SitReps and Step-0 merge-train overlap detection: **2 GPOs** (`gpo_tanda_rewards`, `gpo_hbs_trust`), **6 VP Gurus** (`vpg_home_pages`, `vpg_personal_profile`, `vpg_users`, `vpg_try_interactive`, `vpg_web3`/`vpgb`, `vpg_visual_design`), and **1 CSO** (`cso_security`).
 
 ## What a commit looks like
 
