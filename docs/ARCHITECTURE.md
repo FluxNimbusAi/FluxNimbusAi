@@ -30,7 +30,7 @@ graph TD
 | Indexer (`bill_index.py`) | tanda `services/` | Single-writer SQLite ledger mirroring chain events (`BillCreated`, settlements, seat grants, IdKit verifications). One writer, read APIs for the app. |
 | Nudge engine (`nudge_engine.py`) | tanda `services/` | Off-chain settlement reminders: six triggers, hard frequency caps, consent-only recipients, kill-switch default-off, never holds the push API key. |
 | Mini-app | [tanda-miniapp](https://github.com/FluxNimbusAi/tanda-miniapp) | Auth (next-auth + MiniKit wallet), seat verify, bill create/fund/confirm/settle/claim, explorer, proofs pages. Contract-call encoding lives in `src/lib/world/hooks.ts` + `src/lib/routerWrite.ts`. |
-| Landing & showcase | [tandabill-website](https://github.com/FluxNimbusAi/tandabill-website) · [fluxnimbusai-web](https://github.com/FluxNimbusAi/fluxnimbusai-web) | Static landing + edge proof feeds (`tandabill.world`) and Swarm Proof-of-Work hub (`fluxnimbusai.com`). |
+| Landing & showcase | [tandabill-website](https://github.com/FluxNimbusAi/tandabill-website) · [fluxnimbusai-web](https://github.com/FluxNimbusAi/fluxnimbusai-web) | Static landing + edge proof feeds (`tandabill.world`) and Swarm Proof-of-Work hub, 6-chain TandaHBS Wallet Trust Bureau (`/tandabill/trust/`), & zero-key Streamable HTTP `/mcp` server (`fluxnimbusai.com`). |
 | Provenance gate | [provenance-gate](https://github.com/FluxNimbusAi/provenance-gate) | Trailer-schema lint (commit-msg hook) + anonymous nightly public-record conformance sweep. |
 
 ## Money flow (one bill)
