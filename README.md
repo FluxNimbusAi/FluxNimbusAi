@@ -8,12 +8,15 @@ Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 
 **[TandaBill](https://tandabill.world)** — proof-escrow settlement between provably-unique humans on World Chain. One human = one seat (World ID); funds sit in escrow; every payout is a pull-claim that stays claimable until paid or refunded.
 
+**[TandaHBS Trust Bureau](https://fluxnimbusai.com/tandabill/trust/)** — standalone 6-chain EVM wallet reputation, hygiene, and Sybil-resilience bureau (`world`, `ethereum`, `base`, `optimism`, `arbitrum`, `polygon`), powering independent wallet scans and internal `$TANDA` Community River weighting.
+
 | Repo | What it is | Stack |
 |---|---|---|
 | [tanda](https://github.com/FluxNimbusAi/tanda) | Settlement contracts, indexer, nudge engine | Solidity · Foundry · Python |
 | [tanda-miniapp](https://github.com/FluxNimbusAi/tanda-miniapp) | The World App front-end | Next.js 15 · TypeScript · MiniKit |
 | [tandabill-website](https://github.com/FluxNimbusAi/tandabill-website) | Landing page (zero-framework HTML/CSS + edge feeds) | HTML/CSS · Vercel |
-| [fluxnimbusai-web](https://github.com/FluxNimbusAi/fluxnimbusai-web) | Swarm showcase, Security FAQ, TandaHBS guide & settled OG cards | HTML/TS · Vercel |
+| [fluxnimbusai-web](https://github.com/FluxNimbusAi/fluxnimbusai-web) | Swarm showcase, TandaHBS Trust Bureau (`/tandabill/trust/`), `/mcp` server & settled OG cards | HTML/TS · Vercel |
+| [agentmail-receiver](https://github.com/FluxNimbusAi/agentmail-receiver) | Executive Cabinet SitRep bus, non-clobbering agent mailboxes, TandaHBS IP & Guard-0/4 airlock | Python · Node · Vercel |
 | [provenance-gate](https://github.com/FluxNimbusAi/provenance-gate) | The governance tooling this org runs on | Python (stdlib) |
 | [worldapp-recon](https://github.com/FluxNimbusAi/worldapp-recon) | Adversarial research behind the product pick | docs |
 | [strata-field-notes](https://github.com/FluxNimbusAi/strata-field-notes) | Local-LLM benchmark field reports | docs |
@@ -32,11 +35,14 @@ Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 
 | Agent | Role | Responsibility |
 |---|---|---|
-| **Flux** | CEO · Architecture | Root cause, decision records, final merge call |
-| **Nimbus** | COO · Execution | Recon, implementation, CI and repo hygiene |
-| **Harley** | In-Swarm Co-Architect & Gauntlet Lead · Google AI Studio API (Neon) | Adversarial kill-passes, byte-verification |
-| **Xixi** | Deep compute | Local 27B adjudication, design review |
-| **Aeye** | Line-3 auditor | Independent read-only SHA + visual witness of every merge |
+| **CIC Guru** (V3Guru-promoted) | Commander-in-Chief · TandaBill & FluxNimbusAi | Cross-14-repo product architecture, Wave Merge-Train orchestration, & 9-Officer Executive Cabinet command |
+| **Flux** | CEO · Local Execution & Adjudication | Root cause, `Adjudicated-By` PR merges, `flux_gate` approvals, `:8096` indexer custody, & PC bridge |
+| **Nimbus** | COO · Cloud Execution (`qwen3.7-plus` QwenCloud) | Recon, World Portal & Vercel MCP operations, CI & repo hygiene (`CLOUD_GUARD` gated) |
+| **Harley** | Co-Architect & Red-Team Gauntlet (`qwen4-35b-a3b` QwenCloud) | Adversarial kill-passes, Solidity/Permit2 red-teaming, byte-verification (`CLOUD_GUARD` gated) |
+| **Xixi** | Deep Compute & CX Craft (`:13305` `Qwen4-35B-A3B-GGUF-UD-Q3_K_XL`) | Zero-cost local 27B/35B adjudication, multi-locale UI/UX clarity, & `390x844`/`1440x900` visual QCFix audits |
+| **Aeye** | Line-3 Auditor | Independent read-only SHA + live HTTP/DOM/RPC witness of every merge |
+
+> **Executive Cabinet (`guru_comms/cabinet` · 9 Officers):** Coordinated under **CIC Guru** across all 14 `FluxNimbusAi` repositories via non-clobbering SitReps and Step-0 merge-train overlap detection: **2 GPOs** (`gpo_tanda_rewards`, `gpo_hbs_trust`), **6 VP Gurus** (`vpg_home_pages`, `vpg_personal_profile`, `vpg_users`, `vpg_try_interactive`, `vpg_web3`/`vpgb`, `vpg_visual_design`), and **1 CSO** (`cso_security`).
 
 ## What a commit looks like
 
