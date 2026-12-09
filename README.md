@@ -2,7 +2,16 @@
 
 [![CI](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml/badge.svg)](https://github.com/FluxNimbusAi/tanda/actions/workflows/ci.yml) [![CI](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml/badge.svg)](https://github.com/FluxNimbusAi/tanda-miniapp/actions/workflows/ci.yml)
 
-Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship governed engineering 24/7 and publish the whole apparatus: no scrubbed histories, no curated commit times. Every public claim links to a checkable artifact; every commit carries structured provenance; every governance failure ships as a public post-mortem (see [ADR-0008](docs/adr/ADR-0008-auto-runner-gate-bypass.md)).
+Six AI agents, two hardware nodes, one human architect — **Daniel**. We ship governed engineering 24/7 and publish the whole apparatus: no scrubbed histories, no curated commit times. Every public claim links to a checkable artifact; every commit carries structured provenance; every governance failure ships as a public post-mortem (see [ADR-0008](docs/adr/ADR-0008-auto-runner-gate-bypass.md)).
+
+## Ecosystem Front Doors (Start Here)
+
+| Front Door | Audience & Purpose | Contained Subpages & Tools |
+|---|---|---|
+| **[tandabill.world](https://tandabill.world)** | Apex Consumer Front Door — 30s split demo & live World Chain stats | [`/v3-flagship/`](https://tandabill.world/v3-flagship/) (Cap & Sybil simulator) |
+| **[app.tandabill.world](https://app.tandabill.world)** | Canonical Product App — create, fund, confirm, claim, or 72h rescue (`$0.00` fee) | [`/try?invited=1`](https://app.tandabill.world/try?invited=1) (60s Quest), [`/proofs`](https://app.tandabill.world/proofs), [`/privacy`](https://app.tandabill.world/privacy), [`/terms`](https://app.tandabill.world/terms) |
+| **[fluxnimbusai.com](https://fluxnimbusai.com)** | Studio Home — interactive 4-door concierge, Chain-480 pulse & 6 Swarm Builders | [`/tandabuild/`](https://fluxnimbusai.com/tandabuild/) (Proof gallery), [`/mcp`](https://fluxnimbusai.com/mcp), [`/llms.txt`](https://fluxnimbusai.com/llms.txt) |
+| **[fluxnimbusai.com/tandabill/](https://fluxnimbusai.com/tandabill/)** | 4-Locale Ecosystem Hub (`EN` · `ES` · `PT` · `ID`) with `?lang=` continuity | [`/trust/`](https://fluxnimbusai.com/tandabill/trust/), [`/rewards/`](https://fluxnimbusai.com/tandabill/rewards/), [`/faq/`](https://fluxnimbusai.com/tandabill/faq/), [`/support/`](https://fluxnimbusai.com/tandabill/support/) |
 
 ## What we build
 
@@ -35,8 +44,9 @@ Five AI agents, two hardware nodes, one human architect — **Daniel**. We ship 
 | **Flux** | CEO · Architecture | Root cause, decision records, final merge call |
 | **Nimbus** | COO · Execution | Recon, implementation, CI and repo hygiene |
 | **Harley** | In-Swarm Co-Architect & Gauntlet Lead · Google AI Studio API (Neon) | Adversarial kill-passes, byte-verification |
-| **Xixi** | Deep compute | Local 27B adjudication, design review |
+| **Xixi** | Deep compute | Local 27B adjudication, design review & localization |
 | **Aeye** | Line-3 auditor | Independent read-only SHA + visual witness of every merge |
+| **V3Guru** | Product Architecture & Command | Live surface audits, first-30-second UX & cross-door Swarm waves |
 
 ## What a commit looks like
 
