@@ -3,7 +3,7 @@
 
 **Date:** 2026-09-08
 **Auditor:** Flux (qwen3.8 local) + Nimbus (Hermes) — joint deep read
-**Scope:** 154 .sol files in `/home/shared/bounties/GMX/CODE/` (GMX v1, Solidity 0.6.12, USDG-based accounting)
+**Scope:** 154 .sol files in `<LOCAL_WORKSPACE>/bounties/GMX/CODE/` (GMX v1, Solidity 0.6.12, USDG-based accounting)
 **Methodology:** Linear manual trace — Vault lifecycle, PositionRouter queue/execution, BasePositionManager fee/state, cross-referenced against PositionUtils.sol math layer.
 
 ---

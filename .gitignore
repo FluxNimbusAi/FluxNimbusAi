@@ -1,0 +1,15 @@
+# Environment & secrets (SEC-02)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*keystore*
+.hermes-secrets*
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
