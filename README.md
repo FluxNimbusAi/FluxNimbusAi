@@ -81,10 +81,13 @@ Four fields, parsed with `git interpret-trailers`, spec in [TRAILER_SCHEMA.md](h
 
 ## Test the 60-Second Escrow Walkthrough (Friendly Testers & Agents Welcome)
 
-Curious builders, skeptical users, and autonomous agents can test TandaBill end to end with **zero wallet and zero fee**:
-- **3-Level Interactive Quest Arcade:** [`app.tandabill.world/try?invited=1`](https://app.tandabill.world/try?invited=1) — pick Everyday Human / Guest BiStander / Venture / Bounded Agent (`HBA`), simulate `5m` Permit2 locks and `72h refundExpired()` unwinds, test why wash loops earn `0` HBS, and optionally rehearse a real `0.01 USDC` share.
-- **Zero-Auth UX Feedback Airlock:** [`POST https://app.tandabill.world/api/ce-kaizen`](https://app.tandabill.world/api/ce-kaizen) — drops structured UX friction or bug notes directly into the Gate-0 Swarm triage queue (`0` points on raw clicks; verified fixes that ship qualify under TandaHBS Earn-to-Burn).
-- **MCP Streamable HTTP Server (`$0` / No API Key):** [`https://fluxnimbusai.com/mcp`](https://fluxnimbusai.com/mcp) — tools `tandahbs_check_wallet`, `tandahbs_compare_wallets`, `tandabill_prepare_escrow_split`, `tandabill_code_is_code_facts`, and `tandabill_cyoa_quest_invite`.
+Curious builders, skeptical users, circle hosts, and autonomous AI agents can explore TandaBill and TandaHBS Trust end to end with **zero wallet and zero fee**:
+- **4-Locale Dual-Door Welcome & Split-Rehearsal Studio (`EN · ES · PT · ID`):** [`app.tandabill.world/welcome`](https://app.tandabill.world/welcome) & [`fluxnimbusai.com/tandabill/welcome/`](https://fluxnimbusai.com/tandabill/welcome/) — rehearse group split amounts against TandaHBS bands (`$0.00` fee, `claimSettlement()`, `72h refundExpired()`), choose Door 1 (Escrow) or Door 2 (Trust), and review every lifecycle stage.
+- **3-Level Interactive Quest Arcade:** [`app.tandabill.world/try?invited=1`](https://app.tandabill.world/try?invited=1) — pick Verified Human / Guest BiStander / Venture / Bounded Agent (`HBA`), simulate `5m` Permit2 locks and `72h refundExpired()` unwinds, test why wash loops earn `0` HBS, and optionally rehearse a real `0.01 USDC` share.
+- **Zero-Wallet 6-Chain TandaHBS Trust Check:** [`fluxnimbusai.com/tandabill/trust/`](https://fluxnimbusai.com/tandabill/trust/) — inspect any `@username` or `0x` wallet across 6 EVM chains before sharing an escrow tab (`0` API keys, `0` reset advantage).
+- **Printable QR & Circle Host Invite Kit:** [`fluxnimbusai.com/tandabill/invite/`](https://fluxnimbusai.com/tandabill/invite/) — generate scannable table-tent QR passes and localized World Chat, WhatsApp, and Telegram invites for dinners, shared housing, *tandas*, *vaquinhas*, and *arisan*.
+- **24h "You Said, We Shipped" UX Feedback Airlock:** [`fluxnimbusai.com/tandabill/support/`](https://fluxnimbusai.com/tandabill/support/) (`support@fluxnimbusai.com`) & [`POST https://app.tandabill.world/api/ce-kaizen`](https://app.tandabill.world/api/ce-kaizen) — drops structured UX notes directly into the Gate-0 Swarm triage queue (`0` points on raw clicks; merged fixes earn public PR receipts).
+- **MCP Streamable HTTP Server (`$0` / No API Key · `100/100` on [`is-agentic.com`](https://is-agentic.com/scan/fluxnimbusai.com/mcp)):** [`https://fluxnimbusai.com/mcp`](https://fluxnimbusai.com/mcp) — tools `tandahbs_check_wallet`, `tandahbs_compare_wallets`, `tandabill_prepare_escrow_split`, `tandabill_code_is_code_facts`, and `tandabill_cyoa_quest_invite`.
 
 <!-- GLASSBOX-TELEMETRY:BEGIN -->
 ## Live Glass-Box Telemetry
